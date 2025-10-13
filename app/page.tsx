@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { Check, ArrowRight } from "lucide-react"
+import Link from "next/link"
 
 export default function MembershipLanding() {
   return (
@@ -14,7 +15,7 @@ export default function MembershipLanding() {
           <div className="mx-auto max-w-5xl text-center">
             <div className="mb-8 inline-flex items-center gap-2 border border-primary/30 bg-primary/10 px-4 py-2 font-mono text-xs uppercase tracking-wider text-primary">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-primary" />
-              Sistema de Transformación v2.0
+              NUEVA MEMBRESÍA PABLO ZAMIT
             </div>
 
             <h1 className="mb-8 text-balance font-sans text-5xl font-bold uppercase leading-[0.95] tracking-tighter text-foreground md:text-7xl lg:text-8xl">
@@ -25,50 +26,22 @@ export default function MembershipLanding() {
               <span className="text-primary">Productividad Extrema</span>
             </h1>
 
-            <p className="mb-12 max-w-3xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
-              No es un curso más. Es un{" "}
-              <span className="font-bold text-foreground">ecosistema completo de transformación</span> basado en 3
-              pilares fundamentales que reconstruyen al hombre desde dentro hacia afuera.
-            </p>
 
             <div className="flex flex-wrap justify-center gap-4">
-              <Button
-                size="lg"
-                className="group h-14 bg-accent px-8 text-base font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90"
-              >
-                Empezar Ahora
-                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="h-14 border-2 border-primary/30 bg-transparent px-8 text-base font-bold uppercase tracking-wide text-primary hover:bg-primary/10"
-              >
-                Ver Sistema
-              </Button>
+              <Link href="https://forms.gle/E4W9oeSfsgQb599YA">
+                <Button
+                  size="lg"
+                  className="group h-14 bg-accent px-8 text-base font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90"
+                >
+                  Empezar Ahora
+                  <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Membership Introduction */}
-      <section className="relative overflow-hidden border-b border-border py-20 md:py-32">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
-        <div className="container relative mx-auto px-4">
-          <div className="mx-auto max-w-4xl text-center">
-            <div className="mb-6 inline-block border-l-4 border-accent pl-4 font-mono text-sm uppercase tracking-widest text-accent">
-              NUEVA MEMBRESÍA DE PABLO ZAMIT
-            </div>
-            <h2 className="mb-8 text-4xl font-bold uppercase leading-tight tracking-tight md:text-5xl lg:text-6xl">
-              Sistema integral de transformación masculina
-            </h2>
-            <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Sin rodeos. Sin excusas. <span className="font-bold text-foreground">Solo resultados reales</span> basados
-              en ciencia, disciplina y acción.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* Three Pillars Section */}
       <section className="border-b border-border py-20 md:py-32">
@@ -87,15 +60,17 @@ export default function MembershipLanding() {
                   <br />
                   <span className="text-primary">Sexual</span>
                 </h3>
-                <p className="mb-6 text-xl font-bold text-muted-foreground">El Motor de tu Poder</p>
+                <p className="mb-6 text-xl font-bold text-muted-foreground">
+                  Deja la pornografía y la masturbación y usa la retención seminal para aumentar tu energía
+                </p>
               </div>
               <Card className="border-2 border-border bg-card p-8">
                 <ul className="space-y-5">
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
                     <span className="leading-relaxed">
-                      <strong className="text-foreground">Acceso completo</strong> a más de 11 cursos de Pablo Zamit
-                      sobre Retención Seminal
+                      <strong className="text-foreground">Acceso a todos los cursos</strong> de Pablo Zamit sobre
+                      retención seminal y sexo sin eyaculación
                     </span>
                   </li>
                   <li className="flex gap-4">
@@ -108,15 +83,8 @@ export default function MembershipLanding() {
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
                     <span className="leading-relaxed">
-                      <strong className="text-foreground">Sexo tántrico sin eyaculación</strong> y multiorgasmia
-                      masculina
-                    </span>
-                  </li>
-                  <li className="flex gap-4">
-                    <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
-                    <span className="leading-relaxed">
-                      <strong className="text-foreground">Sesiones semanales de Q&A</strong> con audios privados donde
-                      Pablo responde todas tus dudas
+                      Pablo Zamit responderá el <strong className="text-foreground">100% de las dudas</strong>{" "}
+                      publicadas en el grupo de WhatsApp de la membresía.
                     </span>
                   </li>
                 </ul>
@@ -142,7 +110,7 @@ export default function MembershipLanding() {
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
                     <span className="leading-relaxed">
-                      Acceso a la <strong className="text-foreground">"Enciclopedia de Biohacking"</strong> personal de
+                      Acceso a la <strong className="text-foreground">&quot;Enciclopedia de Biohacking&quot;</strong> personal de
                       Pablo
                     </span>
                   </li>
@@ -169,8 +137,7 @@ export default function MembershipLanding() {
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
                     <span className="leading-relaxed">
-                      <strong className="text-foreground">Bonus:</strong> Arsenal Mental con notas sobre marketing,
-                      ventas e IA
+                      También incluye <strong className="text-foreground">notas sobre marketing, ventas e IA</strong>
                     </span>
                   </li>
                 </ul>
@@ -197,7 +164,7 @@ export default function MembershipLanding() {
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-accent" />
                     <span className="leading-relaxed">
-                      Acceso al <strong className="text-foreground">"Club de Productividad Extrema"</strong>
+                      Acceso al <strong className="text-foreground">&quot;Club de Productividad Extrema&quot;</strong>
                     </span>
                   </li>
                   <li className="flex gap-4">
@@ -217,15 +184,15 @@ export default function MembershipLanding() {
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-accent" />
                     <span className="leading-relaxed">
-                      <strong className="text-foreground">"Parejas de armas"</strong> (accountability partners) para
+                      <strong className="text-foreground">&quot;Parejas de armas&quot;</strong> (accountability partners) para
                       máximo compromiso
                     </span>
                   </li>
                   <li className="flex gap-4">
                     <Check className="mt-1 h-6 w-6 shrink-0 text-accent" />
                     <span className="leading-relaxed">
-                      <strong className="text-foreground">Sin excusas.</strong> Solo resultados medibles semana tras
-                      semana
+                      <strong className="text-foreground">(Próximamente)</strong> Si no puedes asistir a la reunión,
+                      además de las grabaciones, podrás establecer tus metas con nuestro chatbot
                     </span>
                   </li>
                 </ul>
@@ -245,10 +212,10 @@ export default function MembershipLanding() {
                 Inversión
               </div>
               <h2 className="mb-4 text-4xl font-bold uppercase tracking-tight md:text-5xl lg:text-6xl">
-                Tu Plan de Acceso
+                Planes de acceso
               </h2>
               <p className="text-lg text-muted-foreground">
-                Elige el plan que mejor se adapte a tu compromiso con la transformación
+                Elige el plan que mejor se adapte a ti
               </p>
             </div>
 
@@ -261,9 +228,11 @@ export default function MembershipLanding() {
                     <span className="text-5xl font-bold">9,90€</span>
                   </div>
                 </div>
-                <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
-                  Comenzar
-                </Button>
+                <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
+                  <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
+                    Comenzar
+                  </Button>
+                </Link>
               </Card>
 
               {/* 3 Months */}
@@ -275,9 +244,11 @@ export default function MembershipLanding() {
                   </div>
                   <p className="mt-2 font-mono text-sm text-muted-foreground">8€/mes</p>
                 </div>
-                <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
-                  Comenzar
-                </Button>
+                <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
+                  <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
+                    Comenzar
+                  </Button>
+                </Link>
               </Card>
 
               {/* 6 Months */}
@@ -289,9 +260,11 @@ export default function MembershipLanding() {
                   </div>
                   <p className="mt-2 font-mono text-sm text-muted-foreground">7,50€/mes</p>
                 </div>
-                <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
-                  Comenzar
-                </Button>
+                <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
+                  <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
+                    Comenzar
+                  </Button>
+                </Link>
               </Card>
 
               {/* 12 Months - Recommended */}
@@ -308,42 +281,17 @@ export default function MembershipLanding() {
                   </div>
                   <p className="mt-2 font-mono text-sm font-bold text-accent">Solo 5€/mes</p>
                 </div>
-                <Button className="w-full bg-accent font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90">
-                  Comenzar
-                </Button>
+                <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
+                  <Button className="w-full bg-accent font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90">
+                    Comenzar
+                  </Button>
+                </Link>
               </Card>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Final CTA Section */}
-      <section className="relative overflow-hidden py-24 md:py-40">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:48px_48px]" />
-        <div className="absolute inset-0 bg-gradient-to-t from-accent/10 via-transparent to-primary/10" />
-
-        <div className="container relative mx-auto px-4">
-          <div className="mx-auto max-w-4xl text-center">
-            <h2 className="mb-8 text-4xl font-bold uppercase leading-tight tracking-tight md:text-6xl lg:text-7xl">
-              Es Momento
-              <br />
-              de <span className="text-accent">Actuar</span>
-            </h2>
-            <p className="mb-12 text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Cada día que pasa sin tomar acción es un día más lejos del hombre que sabes que puedes ser.{" "}
-              <span className="font-bold text-foreground">La transformación no espera.</span> Tu mejor versión te está
-              esperando.
-            </p>
-            <Button
-              size="lg"
-              className="group h-16 bg-accent px-12 text-lg font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90"
-            >
-              Unirme a la Hermandad
-              <ArrowRight className="ml-2 h-6 w-6 transition-transform group-hover:translate-x-1" />
-            </Button>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }
