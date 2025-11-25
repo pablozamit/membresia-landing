@@ -6,6 +6,14 @@ import Link from "next/link"
 export default function MembershipLanding() {
   return (
     <div className="min-h-screen">
+      {/* Promotional Banner */}
+      <div className="bg-accent text-center text-sm font-bold text-accent-foreground">
+        <div className="container mx-auto px-4 py-3">
+          ¡OFERTA ESPECIAL! Tu matrícula de 6 o 12 meses incluye una llamada de 45 minutos conmigo. Solo hasta el 1 de
+          diciembre.
+        </div>
+      </div>
+
       {/* Hero Section - Solution Introduction */}
       <section className="relative overflow-hidden border-b border-border">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:48px_48px]" />
@@ -198,6 +206,54 @@ export default function MembershipLanding() {
                 </ul>
               </Card>
             </div>
+
+            {/* Pillar 4 */}
+            <div className="grid gap-12 md:grid-cols-2 md:items-center">
+              <div className="md:order-2">
+                <div className="mb-6 inline-flex items-center gap-3">
+                  <div className="inline-flex items-center gap-3 border-2 border-primary bg-primary/10 px-4 py-2 font-mono text-sm font-bold uppercase tracking-wider text-primary">
+                    <span className="font-mono">04</span>
+                    <span className="h-4 w-px bg-primary/50" />
+                    Pilar 4
+                  </div>
+                  <div className="inline-flex items-center gap-3 border-2 border-accent bg-accent/10 px-4 py-2 font-mono text-sm font-bold uppercase tracking-wider text-accent">
+                    NUEVO
+                  </div>
+                </div>
+
+                <h3 className="mb-4 text-4xl font-bold uppercase leading-tight tracking-tight md:text-5xl">
+                  Sistema de
+                  <br />
+                  <span className="text-primary">Clanes</span>
+                </h3>
+                <p className="mb-6 text-xl font-bold text-muted-foreground">Compite. Gana. Conquista.</p>
+              </div>
+              <Card className="border-2 border-border bg-card p-8 md:order-1">
+                <ul className="space-y-5">
+                  <li className="flex gap-4">
+                    <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
+                    <span className="leading-relaxed">
+                      Únete hasta a <strong className="text-foreground">3 clanes</strong>, grupos reducidos de hombres
+                      con objetivos específicos.
+                    </span>
+                  </li>
+                  <li className="flex gap-4">
+                    <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
+                    <span className="leading-relaxed">
+                      <strong className="text-foreground">Ejercicios de potencia, emprendimiento digital, meditación</strong>{" "}
+                      y mucho más.
+                    </span>
+                  </li>
+                  <li className="flex gap-4">
+                    <Check className="mt-1 h-6 w-6 shrink-0 text-primary" />
+                    <span className="leading-relaxed">
+                      Participa en <strong className="text-foreground">retos mensuales</strong> y compite con otros
+                      clanes.
+                    </span>
+                  </li>
+                </ul>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -260,6 +316,9 @@ export default function MembershipLanding() {
                   </div>
                   <p className="mt-2 font-mono text-sm text-muted-foreground">7,50€/mes</p>
                 </div>
+                <div className="mb-4 text-center text-sm">
+                  <p className="font-bold text-accent">Llamada de 45min incluida</p>
+                </div>
                 <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
                   <Button className="w-full border-2 border-primary bg-transparent font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-primary-foreground">
                     Comenzar
@@ -281,12 +340,21 @@ export default function MembershipLanding() {
                   </div>
                   <p className="mt-2 font-mono text-sm font-bold text-accent">Solo 5€/mes</p>
                 </div>
+                <div className="mb-4 text-center text-sm">
+                  <p className="font-bold text-accent">Llamada de 45min incluida</p>
+                </div>
                 <Link href="https://forms.gle/E4W9oeSfsgQb599YA" className="w-full">
                   <Button className="w-full bg-accent font-bold uppercase tracking-wide text-accent-foreground hover:bg-accent/90">
                     Comenzar
                   </Button>
                 </Link>
               </Card>
+            </div>
+            <div className="mt-8 text-center text-sm text-muted-foreground">
+              <p>
+                * La llamada de 45 minutos con Pablo Zamit está incluida en los planes de 6 y 12 meses. Oferta válida
+                hasta el 1 de diciembre.
+              </p>
             </div>
           </div>
         </div>
